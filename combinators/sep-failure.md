@@ -1,0 +1,2 @@
+- If the separator fails between the subject and an input parser, parsing will [[signal/fail|fail]].
+- If the separator fails between two input parsers, parsing will [[panic]].
