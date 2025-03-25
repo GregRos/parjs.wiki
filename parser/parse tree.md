@@ -1,39 +1,58 @@
-The [[parse tree]] is a tree-like structure that you construct when you modify [[🧩 parser|parsers]] with [[⚙️ combinator|combinators]]. It’s technically a graph since it can have loops.
-
-It’s the parser equivalent of a [call graph](https://en.wikipedia.org/wiki/Call_graph).
+The [[parse tree]] is a tree-like structure that you construct when you apply [[⚙️ combinator|combinators]] to [[🧩 parser|parsers]]. It’s the parser equivalent of a [call graph](https://en.wikipedia.org/wiki/Call_graph).
 
 - The **leaf nodes** of this structure are basic parsers, like [[🧩int]], [[🧩ascii]], and [[🧩float]].
 - The **parent nodes** are combinators such as [[⚙️map]], [[⚙️many]], and [[⚙️then]].
 
-Parent nodes always have **labeled edges**. The label describes the purpose of a child parser and is there for debugging or informational purposes.
+The parse tree is an important concept:
 
-Some possible labels include:
+- It guides control flow and creates a link between the parser’s structure and user code.
+- It describes how [[😬⛔Failure propogation|failures are propagated]]. 
+- It can be used to understand otherwise intractable parser architectures.
 
-- [[🧩 parser|subject]] 
+In spite of this, there isn’t a single “parse tree” in the implementation.
 
-- **repeated**
-- **separator**
-- **alternative:01**
-- **item:02**
+**There’s three of them!**
 
-![Parse graph of `int |> then(", ", int) |> many.sepBy(" | ")`](parse-graph.svg "int |> then(", ", int) |> many.sepBy(" | ")")
+- The [[🧩🛠️API Node]] tree, which is what users work with when constructing parsers.
+- The [[core-node]] tree, which is the actual parser structure, consisting of closures within closures and no class in sight.
+- The [[meta-node]] tree, which is a real tree structure with children that can be inspected.
 
-- The parse graph is the best equivalent Parjs has to source code and is an important tool when [[debugging]] your parser.
-- It can also be used to inspect the structure of a parser to give a visual representation of the grammar it’s supposed to parse.
-- It determines how [[failures]] propagate through the parser.
+The connections between the nodes in different trees work like this.
 
-When a [[⚙️ combinator]] is applied to a [[🧩 parser]], creating a **parent node** in the graph, a stack trace is captured that links the node with your source code.
+```mermaid
+graph TB
+classDef x fill:#sss
+API["API node"]
+CORE["CORE node"]
+META["META node"]
+class API,META,CORE x
+API--constructs-->CORE
+API--constructs-->META
+CORE--references-->META
+```
 
-# Assertions
+# Why the split?
+A good question here is – why do we need three trees? Why not one?
 
-When **control flow** leaves a node `parjs` performs various assertions on the [[parsing state]] to make sure there are no bugs. These can be disabled using [[global options]].
+- Separation of concerns
+- Engine-level performance considerations
+- Narrowing the public API
 
-# [[🚀booster|boosters]] and [[tuner|tuners]]
+To understand that, let’s take a look at what each tree does and is good for.
 
-These instance methods modify [[⚙️ combinator|combinators]] or [[🧩 parser|parsers]] before one is applied on the other, so they’re not present in the [[parse tree]].
+## API Tree
+This tree is where the public interface is located and where **parser construction** happens. It has fancy types, elaborate parser constructors, and can involve doing a lot of processing work.
 
-These instance methods modify [[⚙️ combinator|combinators]] **before** they are applied to [[🧩 parser|parsers]], so they’re not present in the [[parse tree]].
+## Meta node
+This is the inspectable version of the tree with the *tree climbing gear*. It has lots of methods for navigating the tree structure, getting all descendants, stuff like that. However, it contains no parser logic at all.
 
-# [[tuner|tuners]]
+That kind of interface would be really out of place as part of the API node and just confuse users who want to build parsers.
 
-These instance methods modify [[🧩 parser|parsers]] **before** they are acted on by [[⚙️ combinator|combinators]], so they’re not present in the [[parse tree]] either.
+## Core node
+Core nodes is where the parsing logic resides. A core node is an object with a single `apply` method, which invokes its parser logic and advances the parsing state. That’s it!
+
+- Functions are deoptimized when they are *polymorphic* — their code puts different-looking objects into the same variables.
+
+- Core nodes are inherently homogenous — they just consist of an `apply` function. All the parser logic and parameters are wrapped up in closures.
+
+- This lets parser logic avoid the deoptimization penalty that comes with polymorphism. 

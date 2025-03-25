@@ -6,9 +6,9 @@ aliases:
 ---
 
 Parsers can fail
-A [[⛔nope]] is emitted when a parser quickly decides that it can’t parse the input it has received. 
+A [[⛔nope]] is emitted when a parser quickly decides that it can’t parse the input it has received.
 
-For example, the [[⚙️many]] combinator applies a [[🧩 parser|subject]] parser until that parser [[signal/fail|⛔‍fails]]. So not only does [[⚙️many]] recover from this failure, it’s even expected to happen.
+For example, the [[⚙️many]] combinator applies a [[🧩 parser|🧩subject]] parser until that parser [[signal/fail|⛔‍fails]]. So not only does [[⚙️many]] recover from this failure, it’s even expected to happen.
 
 Similarly, a [[⛔nope]] result allows the [[⚙️or]] combinator to apply alternative parsers until one [[‍‍‍‍‍‍‍okay|‍‍‍‍‍‍‍✅‍okays]]. Without the [[⛔nope]], it wouldn’t be able to do this.
 

@@ -419,8 +419,23 @@
                   "icon": "lucide-file",
                   "title": "Untitled 5"
                 }
+              },
+              {
+                "id": "4e7a8adc7b4c5e60",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Untitled 6.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Untitled 6"
+                }
               }
-            ]
+            ],
+            "currentTab": 6
           }
         ],
         "direction": "vertical",
@@ -428,13 +443,16 @@
         "y": -836,
         "width": 1365,
         "height": 781,
-        "maximize": false,
+        "maximize": true,
         "zoom": 0
       }
     ]
   },
   "active": "c40397daf8b06b01",
   "lastOpenFiles": [
+    "Untitled 6.md",
+    "Untitled.md",
+    "parser/parse tree.md",
     "concepts/parse graph.md",
     "concepts/debug mode.md",
     "combinators/result selector.md",
@@ -458,9 +476,6 @@
     "combinators/sep-failure.md",
     "combinators/recover.md",
     "combinators/failure.md",
-    "Home.md",
-    "parjs.md",
-    "compatibility.md",
     "api",
     "signal/Forward.dcf"
   ]
