@@ -1,13 +1,13 @@
 #alpha
 > [!warning] Don’t use this
-> This parser is here for compatibility with older versions. Use a [[char parser]] instead.
+> This parser is here for compatibility with older versions. Use a [[🧩char parser]] instead.
 > - They are much better optimized.
 > - They support a wider range of characters.
 > - They’re just nicer to use.
 
 This #🧩parser reads a fixed-length string from the input and returns it. It supports [[tuner|tuners]] that can restrict it to certain kinds of characters.
 
-This parser similar to a [[char parser]], but worse. Its characters are always JavaScript strings of length $1$ and it doesn’t support [[char class|char classes]]. 
+This parser similar to a [[🧩char parser]], but worse. Its characters are always JavaScript strings of length $1$ and it doesn’t support [[char class|char classes]]. 
 
 ```ts title:read.ts
 import {read} from "parjs"
@@ -17,7 +17,7 @@ read(3).parse("abc") // "abc"
 > [!warning] Don’t use this
 > Use [[char class|char classes]] instead.
 
-This [[booster]] lets you limit which chars the combinator is allowed to read. If it encounters a char it’s not supposed to read, parsing will [[signal/fail|fail]]. You can apply it multiple times.
+This [[🚀booster]] lets you limit which chars the combinator is allowed to read. If it encounters a char it’s not supposed to read, parsing will [[signal/fail|fail]]. You can apply it multiple times.
 
 It can accept one of several input types.
 ## string

@@ -3,21 +3,21 @@ This lists breaking changes between v1 and v2. There are a lot but it has been a
 
 Also, the [[compatibility]] import is meant to bridge the two.
 
-# [[float]]
+# [[🧩float]]
 Has a much more restrictive default configuration and you can’t change the base of the number. 
 # `manySepBy`
-All `manyX` combinators are integrated into  [[many]] as [[booster|boosters]], for example [[many#sepBy]].
+All `manyX` combinators are integrated into  [[⚙️many]] as [[🚀booster|boosters]], for example [[⚙️many#sepBy]].
 
 # Character parsing
-All character-based parsers work very differently and are inherently incompatible. Same with parsers that parse strings of specific lengths. See [[char parser|char parsers]] for more information about this.
+All character-based parsers work very differently and are inherently incompatible. Same with parsers that parse strings of specific lengths. See [[🧩char parser|char parsers]] for more information about this.
 
 The [[read]] parser is a hold over from the previous system, but it’s deprecated on release. It doesn’t have the name of a previous parser on purpose. 
 # `thenq`/`qthen`
 These are gone. 
-- `thenq` is replaced by [[skip]] or the [[booster]] [[then#skip]].
-- `qthen` can be replaced using [[then]] and boosters like [[then#at]], [[then#pick]] and so on.
+- `thenq` is replaced by [[⚙️skip]] or the [[🚀booster]] [[⚙️then#skip]].
+- `qthen` can be replaced using [[⚙️then]] and boosters like [[⚙️then#at]], [[⚙️then#pick]] and so on.
 # combinators – no longer functions
-This is detailed in [[combinator|combinators]].
+This is detailed in [[⚙️ combinator|combinators]].
 
 The built-in combinators offered by the library will no longer be functions, as the function API interferes with the special combinator API I want to put on them.
 

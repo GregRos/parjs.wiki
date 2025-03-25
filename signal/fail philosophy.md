@@ -2,7 +2,7 @@ b Instead of using several levels of failure, we’ll use an enum consisting of 
 
 This reason can be likened to how types exceptions work in languages like C# and Java, where you can set up catch clauses to catch specific exceptions but let others pass through.
 
-Combinators like [[or]] that try several parsers will “catch” specific failure types, but not others. 
+Combinators like [[⚙️or]] that try several parsers will “catch” specific failure types, but not others. 
 # Failure types
 - `unexpected-char` — When a character is encountered that doesn’t match what a parser expected.
 - `could-not-parse-string` — When a parser tried to parse an entire string, but failed.

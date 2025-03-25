@@ -1,6 +1,6 @@
 #stage-3 %%Core implementation and characteristics still unclear %%
 
-This #🧩parser is a [[char parser]] for parsing individual Unicode codepoints, or the sequence `\r\n`.
+This #🧩parser is a [[🧩char parser]] for parsing individual Unicode codepoints, or the sequence `\r\n`.
 
 All values in the Unicode range `0x000000 -- 0x10FFFF` are supported, including both assigned and unassigned codepoints.
 # async constructor
@@ -16,7 +16,6 @@ const p = await unicode()
 ```
 
 # [[char class|base char classes]]
-🚧 **WORK IN PROGRESS** 🚧
 
 | ID                | Description                                                               | RegExp                   |
 | ----------------- | ------------------------------------------------------------------------- | ------------------------ |
@@ -43,46 +42,13 @@ const p = await unicode()
 | **NEGATION**      | **Negates another char class**                                            |                          |
 | `"!@gc=Pf"`       | Any character not in the `Pf` GC                                          | `(?!\p{Pf})[\s\S]?`      |
 Note that the `@script` property character class actually uses  both `Script_Extensions` and `Script`.
-# unicode properties
-A list of Unicode properties that can be matched using the `@prop=value` base char class. This is the default list; [[#loading options|fewer properties can be loaded]]. 
 
-| Generate                                         |
-| ------------------------------------------------ |
-| Generate this table based on loaded Unicode data |
-# loading options
-Loading Unicode data can be customized using members from `parjs/unicode`.
-## sync constructor
-This import also contains a sync constructor for the parser, which you can use if you don’t have any other choice.
+|     |
+| --- |
+|     |
 
-```ts title:unicode.import.ts
-import {unicodeSync} from "parjs/unicode"
-// This will load Unicode data synchronously, potentially blocking
-// for a long time.
-const p = unicodeSync()
-```
-
-## loading binary data
-By default, the Unicode data `parjs` needs is encoded as base64 and embedded in the source code. This is the case even if the async constructor is used. However, there are some drawbacks with this approach.
-
-1. `parjs` loads a relatively large dataset, which you might not actually need.
-2. base64 is not space-efficient and parsing it is a bit redundant.
-
-It’s possible to construct a custom Unicode dataset and load it as binary data instead. This can be achieved using the [[parjs construct-unicode]] script during development and the `configure `function.
-
-```ts title:unicde.loader.ts
-import {configure} from "parjs/unicode"
-configure({
-    loader: "binary",
-    async load() {
-        return fetch("/parjs.unicode.bin")
-    }
-})
-
-```
-
-This modifies how Unicode data is loaded globally. You’ll also need to implement a `loadSync` function if you want `unicodeSync` to work.
 # Implementation
-This [[char parser]] is implemented using a custom persistent array-mapped trie data structure, inspired by [UTrie](https://unicode-org.github.io/icu/design/struct/utrie), with individual bits as values. Each bit signifies whether a given Unicode codepoint is part of the [[char class]] or not.
+This [[🧩char parser]] is implemented using a custom persistent array-mapped trie data structure, inspired by [UTrie](https://unicode-org.github.io/icu/design/struct/utrie), with individual bits as values. Each bit signifies whether a given Unicode codepoint is part of the [[char class]] or not.
 
 The data structure has extensive support for sparse and range-based data and allows the [[unicode]] parser to recognize all values in the Unicode range, including both assigned and unassigned codepoints. 
 

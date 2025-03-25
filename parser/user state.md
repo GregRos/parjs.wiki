@@ -5,7 +5,7 @@ Parjs supports a mechanism called *user state*, which it inherits from libraries
 2. Passing information between parsers indirectly, in parallel to the [[result]], through mutation.
 3. Context-specific parsing parameters.
 
-Parsers don’t support user state by default. Instead, to get a parser that supports user state, you must use the [[stateful]] function, which returns a factory object that has the same interface as the `"parjs"` module, including all of its [[parser|parsers]], but specialized for a specific type of state.
+Parsers don’t support user state by default. Instead, to get a parser that supports user state, you must use the [[stateful]] function, which returns a factory object that has the same interface as the `"parjs"` module, including all of its [[🧩 parser|parsers]], but specialized for a specific type of state.
 
 User state needs to come from somewhere outside the parser, for which there are two possibilities:
 
@@ -16,6 +16,6 @@ Even with a default, the user state can be overridden by supplying it as an argu
 
 The user state is supplied as a second argument to functions accepted by combinators, such as the projections or validators accepted by:
 
-- [[map]]
-    - [[must]]
-- [[each]]
+- [[⚙️map]]
+    - [[⚙️must]]
+- [[⚙️each]]

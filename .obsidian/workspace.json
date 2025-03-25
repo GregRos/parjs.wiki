@@ -55,16 +55,128 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "combinators/as .. then.md",
+                "file": "combinators/🚀booster.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "as .. then"
+              "title": "🚀booster"
+            }
+          },
+          {
+            "id": "9fcd7313b497bdf0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "combinators/⚙️ combinator.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "⚙️ combinator"
+            }
+          },
+          {
+            "id": "623de7633b593ab8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "combinators/🚀booster.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🚀booster"
+            }
+          },
+          {
+            "id": "04e9b524f796040c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "parsing characters/char class.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "char class"
+            }
+          },
+          {
+            "id": "4e0b53913754ca9c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "signal/signal.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "signal"
+            }
+          },
+          {
+            "id": "fcfbce67e829db26",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "signal/signal.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "signal"
+            }
+          },
+          {
+            "id": "c40397daf8b06b01",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "parser/parse tree.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "parse tree"
+            }
+          },
+          {
+            "id": "e0b823aca78aac78",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "combinators/⚙️many.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "⚙️many"
+            }
+          },
+          {
+            "id": "edf2fedd29c0e233",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "combinators/⚙️then.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "⚙️then"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -96,7 +208,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "```",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -212,26 +324,144 @@
       "publish:Publish changes...": false
     }
   },
-  "active": "18525d172b7d3788",
+  "floating": {
+    "id": "212fbeb4889478b8",
+    "type": "floating",
+    "children": [
+      {
+        "id": "5ef5925bc090da88",
+        "type": "window",
+        "children": [
+          {
+            "id": "f756309a71522a16",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "99ca184662042ea2",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Untitled.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Untitled"
+                }
+              },
+              {
+                "id": "9093565b4dd7aac6",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Untitled 1.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Untitled 1"
+                }
+              },
+              {
+                "id": "5772508bab4f2814",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Untitled 2.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Untitled 2"
+                }
+              },
+              {
+                "id": "3a49bb4a0145e4e9",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Untitled 3.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Untitled 3"
+                }
+              },
+              {
+                "id": "b7dacad6389fe447",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Untitled 4.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Untitled 4"
+                }
+              },
+              {
+                "id": "24de8a19dc4d052a",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Untitled 5.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Untitled 5"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 7,
+        "y": -836,
+        "width": 1365,
+        "height": 781,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "c40397daf8b06b01",
   "lastOpenFiles": [
-    "breaking changes.md",
-    "compatibility.md",
-    "parjs.md",
-    "Untitled.md",
-    "Untitled 1.md",
-    "kubeq.md",
+    "concepts/parse graph.md",
+    "concepts/debug mode.md",
+    "combinators/result selector.md",
+    "combinators/🚀booster.md",
+    "combinators/⚙️then.md",
+    "utilities/parjs construct-unicode.md",
+    "signal/okay.md",
+    "signal/signal.md",
+    "signal/panic.md",
+    "signal/fail.md",
+    "signal/fail philosophy.md",
+    "signal/⛔nope.md",
+    "failures/😬⛔Failure propogation.md",
+    "signal/⛔😬 fail.md",
+    "parsing characters/🧩char parser.md",
+    "parsing characters/char class.md",
+    "parsing characters/base char class.md",
+    "parser/🧩 parser.md",
+    "concepts/global options.md",
+    "concepts/debugging.md",
+    "combinators/sep-failure.md",
+    "combinators/recover.md",
+    "combinators/failure.md",
     "Home.md",
-    "combinators.md",
-    "combinators/as .. then.md",
-    "✨ START HERE ✨.md",
-    "nodes types/meta-node.md",
-    "parser/internal/parser core.md",
-    "nodes types/API Node.md",
-    "parser/parser.md",
-    "nodes types/core-node.md",
-    "nodes types/Parser tree components.md",
-    "nodes types/Parser tree components - Copy (2).md",
-    "nodes types/Parser tree components - Copy.md",
+    "parjs.md",
+    "compatibility.md",
+    "api",
     "signal/Forward.dcf"
   ]
 }

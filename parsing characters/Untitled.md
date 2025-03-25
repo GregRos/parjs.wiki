@@ -1,7 +1,7 @@
 
 This is achieved using the [[char class]] system, which lets you construct arbitrary classes of characters from known classes together with `and`, `or`, and similar operations.
 
-These char classes are implemented by a [[char parser]]. Different char parsers have different definitions of what *character* means.
+These char classes are implemented by a [[🧩char parser]]. Different char parsers have different definitions of what *character* means.
 
 EXAMPLE OF WEIRD CHARACTERS
   vb 
@@ -14,7 +14,7 @@ However, parsers that can parse larger ranges of characters have a lot more over
 
 
 
-[[char parser]] system, which allows you to construct these arbitrary sets called [[char class|char classes]] from known sets together with `and`, `or`, and similar operations.
+[[🧩char parser]] system, which allows you to construct these arbitrary sets called [[char class|char classes]] from known sets together with `and`, `or`, and similar operations.
 
 These 
 
