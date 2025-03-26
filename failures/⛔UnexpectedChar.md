@@ -2,7 +2,7 @@ This #nope happens when a parser quickly encounters a char it can’t parse. It�
 ## cause
 The expected character(s) and what was actually found.
 ## sources
-- [[🧩ascii]], [[unicode]] — When parsing a char outside of its [[char class]]
+- [[🉑ascii]], [[🉑unicode]] — When parsing a char outside of its [[🉑char class specifier]]
 - [[🧩int]] when give any of the inputs:
     - `abc`
     - `++1`

@@ -39,7 +39,7 @@ You could also simply add additional named char classes you find useful. You sho
 ## rules
 
 1. **ASCII:** Specifiers should use ASCII for syntax elements.
-2. **First char:** The first character of a specifier determines its type, and the second character can determine a subtype.
+2. **First char:**
 3. **No escape:** Specifier shouldn’t have or need an escaping mechanism.
 4. **No formatting:** Shouldn’t have non-functional elements like whitespace.
 5. **Type checked:** Specifiers should be simple enough to type check using TypeScript.

@@ -2,7 +2,7 @@
 #alpha
 When you use apply [[⚙️ combinator|combinators]] on [[🧩 parser|parsers]] you construct a graph structure called a [[parse tree]].
 
-The leaves of the [[parse tree]] are building block [[🧩 parser|parsers]], such as [[🧩char parser|char parsers]], [[🧩int]], [[🧩bool]], and so forth. Parent nodes are combinators such as [[⚙️map]] and [[⚙️many]].
+The leaves of the [[parse tree]] are building block [[🧩 parser|parsers]], such as [[🉑char parser|char parsers]], [[🧩int]], [[🧩bool]], and so forth. Parent nodes are combinators such as [[⚙️map]] and [[⚙️many]].
 
 When you apply a [[⚙️ combinator]] to a [[🧩 parser]], a stack trace is captured. This stack trace lets
 
@@ -45,6 +45,6 @@ In practice, the [[parse tree]] may not look exactly like what you construct. Ho
 
 Every node in the [[parse tree]] adds some amount of overhead, but gives you the ability to trace failures down to the node in question.
 
-[[🚀booster|boosters]] and [[tuner|tuners]] do not contribute to the parse tree. Instead, they modify a node before it’s inserted into one. This has both benefits and drawbacks.
+[[🚀booster|boosters]] and [[🛠️tuner|tuners]] do not contribute to the parse tree. Instead, they modify a node before it’s inserted into one. This has both benefits and drawbacks.
 
-1. [[tuner|tuners]] let you construct
+1. [[🛠️tuner|tuners]] let you construct

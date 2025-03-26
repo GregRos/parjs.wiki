@@ -3,7 +3,7 @@ aliases:
   - parser cores
 ---
 #stage-3
-The parser core is a lean implementation of parser logic, as well as the implementation of [[tuner|tuners]]. 
+The parser core is a lean implementation of parser logic, as well as the implementation of [[🛠️tuner|tuners]]. 
 
 ```ts title:internal.class.ts
 
@@ -28,7 +28,7 @@ The central method of the core parser is called `_impl`, and this method contain
 
 `_impl` is expected to return a [[signal]] object of the type `tmp_ParjsSignal`. As an optimization, the parser may choose to return the same object with every call to `_impl`, mutating it to reflect the state of the call, so parent parsers shouldn’t store this signal object. The unusual `tmp_` prefix is meant to reflect this.
 
-[[tuner|tuners]] are defined as instance methods on the parser core, accepting parameters and returning a new parser core object. They should not create a parent parser core, but rather a sibling parser with a different configuration.
+[[🛠️tuner|tuners]] are defined as instance methods on the parser core, accepting parameters and returning a new parser core object. They should not create a parent parser core, but rather a sibling parser with a different configuration.
 
 
 - The stack is mutable. When parsing succeeds, it’s modified to reflect the current parsing state.

@@ -30,7 +30,7 @@ int
 
 # must
 
-This [[tuner]] lets you add another assertion predicate.
+This [[🛠️tuner]] lets you add another assertion predicate.
 
 ```ts
 int.pipe(

@@ -1,6 +1,6 @@
 The [[parse tree]] is a tree-like structure that you construct when you apply [[⚙️ combinator|combinators]] to [[🧩 parser|parsers]]. It’s the parser equivalent of a [call graph](https://en.wikipedia.org/wiki/Call_graph).
 
-- The **leaf nodes** of this structure are basic parsers, like [[🧩int]], [[🧩ascii]], and [[🧩float]].
+- The **leaf nodes** of this structure are basic parsers, like [[🧩int]], [[🉑ascii]], and [[🧩float]].
 - The **parent nodes** are combinators such as [[⚙️map]], [[⚙️many]], and [[⚙️then]].
 
 The parse tree is an important concept:

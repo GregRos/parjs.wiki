@@ -5,8 +5,8 @@ aliases:
 
 Here is a table of recognized char classes, together with a description and notes indicating which parser supports what. See the parser documentation for a complete list and description of each char class that parser supports.
 
-> ᵁ — Supported by [[unicode]]
-> ᴬ — Supported by [[🧩ascii]].
+> ᵁ — Supported by [[🉑unicode]]
+> ᴬ — Supported by [[🉑ascii]].
 
 | Specifier        | Description                                                               |
 | ---------------- | ------------------------------------------------------------------------- |

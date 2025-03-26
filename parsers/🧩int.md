@@ -9,9 +9,8 @@ This is the primary #🧩parser for parsing integers in any base. By default, it
 - With or without a sign character
 - Returning them as `number`
 
-If the parsed value is too big to represent exactly as a `number`, parsing will [[panic]]. 
-%% 
-# type(sType)
+Parsing will panic with [[😬ReprOutOfBounds]] if the input is an integer that can’t be represented as a JavaScript safe integer.
+# 🛠️ type #🛠️tuner 
 This tuner lets you change the return type of the parser. It lets you parse larger integers without panicking.
 
 It accepts one of the following strings:
@@ -29,16 +28,16 @@ int.type("bigint").parse(
     "1234567891011121314151617181920"
 ) // 1234567891011121314151617181920n
 ```
- %%
- # sign(bYes)
-This [[tuner]] lets you turn off parsing the sign character.
+
+# 🛠️sign(bYes) #🛠️tuner 
+This [[🛠️tuner]] lets you turn off parsing the sign character.
 
 ```ts title:int.sign.ts
 int.sign(false).parse("12345") // 12345
 ```
 
-# base(iBase)
-This [[tuner]] lets you parse integers in bases other than base $10$, up to $36$. Letter digits are not case-sensitive. 
+# 🛠️base #🛠️tuner 
+This [[🛠️tuner]] lets you parse integers in bases other than base $10$, up to $36$. Letter digits are not case-sensitive. 
 
 ```ts title:int.base.ts
 int.base(16).parse("F1f") // ??

@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "parsing characters/char class.md",
+                "file": "parsing characters/🉑char class specifier.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "char class"
+              "title": "🉑char class specifier"
             }
           },
           {
@@ -125,26 +125,40 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "signal/signal.md",
+                "file": "parsing characters/🉑char parser.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "signal"
+              "title": "🉑char parser"
             }
           },
           {
-            "id": "c40397daf8b06b01",
+            "id": "267f2c0ff4877353",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "parser/parse tree.md",
+                "file": "parsing characters/🉑char class specifier.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "parse tree"
+              "title": "🉑char class specifier"
+            }
+          },
+          {
+            "id": "0d8b29251fd64516",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "parsing characters/🉑ascii.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🉑ascii"
             }
           },
           {
@@ -176,7 +190,7 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -208,7 +222,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "```",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -329,153 +343,97 @@
     "type": "floating",
     "children": [
       {
-        "id": "5ef5925bc090da88",
+        "id": "d1dfcc71eb7ff5f2",
         "type": "window",
         "children": [
           {
-            "id": "f756309a71522a16",
+            "id": "33978cfa7c2e71b8",
             "type": "tabs",
             "children": [
               {
-                "id": "99ca184662042ea2",
+                "id": "0d82fe8499bc4c6a",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Untitled.md",
+                    "file": "parsing characters/Untitled.md",
                     "mode": "source",
                     "source": false
                   },
                   "icon": "lucide-file",
                   "title": "Untitled"
                 }
-              },
-              {
-                "id": "9093565b4dd7aac6",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Untitled 1.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Untitled 1"
-                }
-              },
-              {
-                "id": "5772508bab4f2814",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Untitled 2.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Untitled 2"
-                }
-              },
-              {
-                "id": "3a49bb4a0145e4e9",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Untitled 3.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Untitled 3"
-                }
-              },
-              {
-                "id": "b7dacad6389fe447",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Untitled 4.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Untitled 4"
-                }
-              },
-              {
-                "id": "24de8a19dc4d052a",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Untitled 5.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Untitled 5"
-                }
-              },
-              {
-                "id": "4e7a8adc7b4c5e60",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Untitled 6.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Untitled 6"
-                }
               }
-            ],
-            "currentTab": 6
+            ]
           }
         ],
         "direction": "vertical",
-        "x": 7,
-        "y": -836,
-        "width": 1365,
-        "height": 781,
+        "x": 344,
+        "y": 46,
+        "width": 1025,
+        "height": 800,
         "maximize": true,
+        "zoom": 0
+      },
+      {
+        "id": "523d81b0e6126654",
+        "type": "window",
+        "children": [
+          {
+            "id": "e0525ade2582ec04",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "08aaf8f51aeacccd",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "New tab"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 323,
+        "y": -792,
+        "width": 1025,
+        "height": 801,
+        "maximize": false,
         "zoom": 0
       }
     ]
   },
-  "active": "c40397daf8b06b01",
+  "active": "0d8b29251fd64516",
   "lastOpenFiles": [
-    "Untitled 6.md",
-    "Untitled.md",
-    "parser/parse tree.md",
-    "concepts/parse graph.md",
-    "concepts/debug mode.md",
-    "combinators/result selector.md",
-    "combinators/🚀booster.md",
-    "combinators/⚙️then.md",
-    "utilities/parjs construct-unicode.md",
-    "signal/okay.md",
-    "signal/signal.md",
-    "signal/panic.md",
-    "signal/fail.md",
-    "signal/fail philosophy.md",
-    "signal/⛔nope.md",
-    "failures/😬⛔Failure propogation.md",
-    "signal/⛔😬 fail.md",
-    "parsing characters/🧩char parser.md",
-    "parsing characters/char class.md",
+    "parsing characters/Untitled.md",
+    "parsing characters/🉑ascii.md",
+    "parsing characters/Untitled 1.md",
+    "parsing characters/Untitled 2.md",
+    "parsing characters/🉑unicode.md",
+    "parsing characters/🉑char parser.md",
+    "parsing characters/🉑char class specifier.md",
+    "parsing characters/🉑char class operators.md",
+    "parsing characters/🉑building a char parser.md",
     "parsing characters/base char class.md",
-    "parser/🧩 parser.md",
-    "concepts/global options.md",
-    "concepts/debugging.md",
-    "combinators/sep-failure.md",
-    "combinators/recover.md",
-    "combinators/failure.md",
+    "parsing characters/char set.md",
+    "parsing characters/Decision notes on char parsers.md",
+    "parsing characters/DSL.md",
+    "parsing characters/unicode - custom loading.md",
+    "signal/signal.md",
+    "parsers/🧩🗑️read.md",
+    "parsers/🧩s.md",
+    "Untitled 3.md",
+    "Untitled 1.md",
+    "parsing characters/building char classes.md",
+    "parser/🛠️tuner.md",
+    "parsers/🧩string.md",
+    "parsers/🧩rest.md",
+    "parsers/🧩regexp.md",
+    "parsers/🧩mapping.md",
+    "parsers/🧩later.md",
     "api",
     "signal/Forward.dcf"
   ]

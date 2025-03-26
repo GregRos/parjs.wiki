@@ -1,4 +1,4 @@
-This script lets you construct a Unicode dataset, storing it directly as binary data in a file. You can then tell `parjs` how to fetch this file to construct the [[unicode]] parser.
+This script lets you construct a Unicode dataset, storing it directly as binary data in a file. You can then tell `parjs` how to fetch this file to construct the [[🉑unicode]] parser.
 
 ```
 Usage: parjs construct-unicode [options] <file>

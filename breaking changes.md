@@ -9,9 +9,9 @@ Has a much more restrictive default configuration and you can’t change the bas
 All `manyX` combinators are integrated into  [[⚙️many]] as [[🚀booster|boosters]], for example [[⚙️many#sepBy]].
 
 # Character parsing
-All character-based parsers work very differently and are inherently incompatible. Same with parsers that parse strings of specific lengths. See [[🧩char parser|char parsers]] for more information about this.
+All character-based parsers work very differently and are inherently incompatible. Same with parsers that parse strings of specific lengths. See [[🉑char parser|char parsers]] for more information about this.
 
-The [[read]] parser is a hold over from the previous system, but it’s deprecated on release. It doesn’t have the name of a previous parser on purpose. 
+The [[🧩🗑️read]] parser is a hold over from the previous system, but it’s deprecated on release. It doesn’t have the name of a previous parser on purpose. 
 # `thenq`/`qthen`
 These are gone. 
 - `thenq` is replaced by [[⚙️skip]] or the [[🚀booster]] [[⚙️then#skip]].

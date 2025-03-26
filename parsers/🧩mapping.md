@@ -39,9 +39,8 @@ mapping(
 ).parse("object"); // {}
 ```
 
-# also
-
-This [[tuner]] lets you expand the mapping with additional entries.
+# 🛠️also
+This [[🛠️tuner]] lets you expand the mapping with additional entries.
 
 ```ts title:mapping.also.ts
 import { mapping } from "parjs";
