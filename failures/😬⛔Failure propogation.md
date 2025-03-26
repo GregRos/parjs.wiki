@@ -2,7 +2,7 @@ As a failure signal propagates through the [[parse tree]], it can be handled by 
 
 # Recovery
 
-Some [[⚙️ combinator|combinators]] will **recover** from some kinds of failures. For example, the [[⚙️or]] combinator will recover from all [[⛔nope]] failures, while [[⚙️catch]] can be used to recover from anything else.
+Some [[⚙️ combinator|️combinators]] will **recover** from some kinds of failures. For example, the [[⚙️or]] combinator will recover from all [[⛔nope]] failures, while [[⚙️catch]] can be used to recover from anything else.
 
 When a parser recovers from a failure, it will succeed (typically without consuming any input), do _something_, and finally yield some result. All parsers that succeed have to yield a result.
 

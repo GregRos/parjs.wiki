@@ -1,1 +1,0 @@
-In addition to the individual configuration of each parser, parsers also have a global configuration. 

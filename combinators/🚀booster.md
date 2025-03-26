@@ -5,7 +5,7 @@ aliases:
 
 A #🚀booster is an **instance method** defined on the [[⚙️ combinator]] object itself. It’s used to transform the combinator before it’s applied to the parser.
 
-Applying a [[⚙️ combinator]] is applied to a [[🧩 parser]]. Since [[🚀booster|boosters]] are called before this happens, they don’t produce extra nodes. Instead, they just change what the node that the combinator creates once it’s applied.
+Applying a [[⚙️ combinator]] is applied to a [[🧩 parser]]. Since [[🚀booster|🚀boosters]] are called before this happens, they don’t produce extra nodes. Instead, they just change what the node that the combinator creates once it’s applied.
 
 Boosters come in several flavors:
 
@@ -27,7 +27,7 @@ import { or } from "parjs";
 int.pipe(or("a string").or("another string")).parse("another string"); // "another string"
 ```
 
-This kind of booster exists on most [[⚙️ combinator|combinators]], since there is no overhead involved with this action, nor does calling the booster add any more complexity to its type.
+This kind of booster exists on most [[⚙️ combinator|️combinators]], since there is no overhead involved with this action, nor does calling the booster add any more complexity to its type.
 
 If it exists, this booster has the same name as the combinator, or a related name.
 

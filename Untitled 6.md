@@ -1,12 +1,9 @@
-
 Parent nodes always have **labeled edges**. The label describes the purpose of a child parser and is there for debugging or informational purposes.
 
 Some possible labels include:
 
 - [[🧩 parser|🧩subject]] — Reserved for the main input parser a combinator is invoked on.
 - [[🧩 parser|🧩separator]] — Used for separators, such as via [[⚙️many#sepBy]].
-
-
 
 ![Parse graph of `int |> then(", ", int) |> many.sepBy(" | ")`](parse-graph.svg "int |> then(", ", int) |> many.sepBy(" | ")")
 
@@ -18,13 +15,12 @@ When a [[⚙️ combinator]] is applied to a [[🧩 parser]], creating a **paren
 
 # Assertions
 
+# [[🚀booster|🚀boosters]] and [[🛠️tuner|️tuners]]
 
-# [[🚀booster|boosters]] and [[🛠️tuner|tuners]]
+These instance methods modify [[⚙️ combinator|⚙️combinators]] or [[🧩 parser|🧩parsers]] before one is applied on the other, so they’re not present in the [[parse tree]].
 
-These instance methods modify [[⚙️ combinator|combinators]] or [[🧩 parser|parsers]] before one is applied on the other, so they’re not present in the [[parse tree]].
+These instance methods modify [[⚙️ combinator|⚙️combinators]] **before** they are applied to [[🧩 parser|🧩parsers]], so they’re not present in the [[parse tree]].
 
-These instance methods modify [[⚙️ combinator|combinators]] **before** they are applied to [[🧩 parser|parsers]], so they’re not present in the [[parse tree]].
+# [[🛠️tuner|️tuners]]
 
-# [[🛠️tuner|tuners]]
-
-These instance methods modify [[🧩 parser|parsers]] **before** they are acted on by [[⚙️ combinator|combinators]], so they’re not present in the [[parse tree]] either.
+These instance methods modify [[🧩 parser|🧩parsers]] **before** they are acted on by [[⚙️ combinator|⚙️combinators]], so they’re not present in the [[parse tree]] either.

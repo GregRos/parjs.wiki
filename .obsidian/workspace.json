@@ -125,40 +125,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "parsing characters/🉑char parser.md",
+                "file": "combinators/⚙️ combinator.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🉑char parser"
-            }
-          },
-          {
-            "id": "267f2c0ff4877353",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "parsing characters/🉑char class specifier.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "🉑char class specifier"
-            }
-          },
-          {
-            "id": "0d8b29251fd64516",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "parsing characters/🉑ascii.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "🉑ascii"
+              "title": "⚙️ combinator"
             }
           },
           {
@@ -190,7 +162,7 @@
             }
           }
         ],
-        "currentTab": 10
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -222,7 +194,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "\\p{",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -356,15 +328,30 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "parsing characters/Untitled.md",
+                    "file": "parsing characters/Notes.md",
                     "mode": "source",
                     "source": false
                   },
                   "icon": "lucide-file",
-                  "title": "Untitled"
+                  "title": "Notes"
+                }
+              },
+              {
+                "id": "0d8b29251fd64516",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "signal/⛔nope.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "⛔nope"
                 }
               }
-            ]
+            ],
+            "currentTab": 1
           }
         ],
         "direction": "vertical",
@@ -406,34 +393,34 @@
       }
     ]
   },
-  "active": "0d8b29251fd64516",
+  "active": "fcfbce67e829db26",
   "lastOpenFiles": [
-    "parsing characters/Untitled.md",
-    "parsing characters/🉑ascii.md",
-    "parsing characters/Untitled 1.md",
-    "parsing characters/Untitled 2.md",
-    "parsing characters/🉑unicode.md",
     "parsing characters/🉑char parser.md",
-    "parsing characters/🉑char class specifier.md",
-    "parsing characters/🉑char class operators.md",
-    "parsing characters/🉑building a char parser.md",
-    "parsing characters/base char class.md",
-    "parsing characters/char set.md",
-    "parsing characters/Decision notes on char parsers.md",
-    "parsing characters/DSL.md",
-    "parsing characters/unicode - custom loading.md",
-    "signal/signal.md",
-    "parsers/🧩🗑️read.md",
-    "parsers/🧩s.md",
+    "failure.md",
+    "combinators/⚙️skip.md",
+    "combinators/⚙️ combinator.md",
+    "compatibility.md",
+    "Untitled 4.md",
+    "Untitled 2.md",
+    "Untitled 5.md",
+    "Untitled.md",
+    "Performance philsophy.md",
+    "Untitled 6.md",
     "Untitled 3.md",
-    "Untitled 1.md",
-    "parsing characters/building char classes.md",
-    "parser/🛠️tuner.md",
-    "parsers/🧩string.md",
-    "parsers/🧩rest.md",
-    "parsers/🧩regexp.md",
-    "parsers/🧩mapping.md",
-    "parsers/🧩later.md",
+    "parsing characters/Notes.md",
+    "parsing characters/unicode - custom loading.md",
+    "parser/capture tree.md",
+    "parser/user state.md",
+    "parser/parsing state.md",
+    "parser/parse tree.md",
+    "signal/Upgrading failure.md",
+    "signal/signal.md",
+    "signal/okay.md",
+    "signal/⛔nope.md",
+    "signal/fail.md",
+    "signal/fail philosophy.md",
+    "parser/parse trace.md",
+    "parser/oldParse.md",
     "api",
     "signal/Forward.dcf"
   ]

@@ -2,7 +2,7 @@
 #alpha
 This #⚙️combinator is the main combinator for applying one parser after another.
 
-It receives one or more parsers as inputs to apply, which can be extended, customized, and projected using various [[🚀booster|boosters]].
+It receives one or more parsers as inputs to apply, which can be extended, customized, and projected using various [[🚀booster|🚀boosters]].
 
 - It will first apply the [[🧩 parser|🧩subject]] parser, collecting it result in an array.
 - If it [[okay|✅okayed]], it will apply the first input parser in the sequence, collecting its result too.
@@ -89,7 +89,7 @@ int.pipe(then(int, int).sepBy(",")).parse("1,2"); // [1, 2, 3]
 %% # as
 This [[🚀booster]] lets you transition to the [[⚙️as .. then]] combinator, which acts like [[⚙️then]] but returns its results as a dictionary object rather than an array.
 
-You must give it a name for each parser in the sequence that will be in the result, since the [[⚙️as .. then]] combinator expects each one to have a name. After that, you can continue the sequence using the [[⚙️as .. then]] combinator's [[🚀booster|boosters]].
+You must give it a name for each parser in the sequence that will be in the result, since the [[⚙️as .. then]] combinator expects each one to have a name. After that, you can continue the sequence using the [[⚙️as .. then]] combinator's [[🚀booster|🚀boosters]].
 
 ```ts
 import { int, then, skip, string, as } from "parjs";

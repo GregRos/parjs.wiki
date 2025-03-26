@@ -8,7 +8,7 @@ import { int, label } from "parjs";
 int.pipe(as("L")).parse("1"); // {L: 1}
 ```
 
-This begins a sequence you can continue with several [[🚀booster|boosters]].
+This begins a sequence you can continue with several [[🚀booster|🚀boosters]].
 
 # then
 
@@ -79,7 +79,7 @@ int.pipe(as("first").then("second", int).sepBy(" + ")).parse("1 + 1"); // {first
 
 # collect
 
-This [[🚀booster]] is the inverse of the [[⚙️then#as]] booster, and lets you discard the names of the parsers, turning the combinator into an equivalent [[⚙️then]] combinator. This includes parsers introduced using the other [[🚀booster|boosters]].
+This [[🚀booster]] is the inverse of the [[⚙️then#as]] booster, and lets you discard the names of the parsers, turning the combinator into an equivalent [[⚙️then]] combinator. This includes parsers introduced using the other [[🚀booster|🚀boosters]].
 
 ```ts title:as_then.collect.ts
 int.pipe(as("L").skip(" + ").then("R", int).collect()).parse("1 + 1"); // {L: 1, R: 1}

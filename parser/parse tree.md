@@ -1,4 +1,4 @@
-The [[parse tree]] is a tree-like structure that you construct when you apply [[⚙️ combinator|combinators]] to [[🧩 parser|parsers]]. It’s the parser equivalent of a [call graph](https://en.wikipedia.org/wiki/Call_graph).
+The [[parse tree]] is a tree-like structure that you construct when you apply [[⚙️ combinator|️combinators]] to [[🧩 parser|🧩parsers]]. It’s the parser equivalent of a [call graph](https://en.wikipedia.org/wiki/Call_graph).
 
 - The **leaf nodes** of this structure are basic parsers, like [[🧩int]], [[🉑ascii]], and [[🧩float]].
 - The **parent nodes** are combinators such as [[⚙️map]], [[⚙️many]], and [[⚙️then]].
@@ -6,7 +6,7 @@ The [[parse tree]] is a tree-like structure that you construct when you apply [[
 The parse tree is an important concept:
 
 - It guides control flow and creates a link between the parser’s structure and user code.
-- It describes how [[😬⛔Failure propogation|failures are propagated]]. 
+- It describes how [[😬⛔Failure propogation|failures are propagated]].
 - It can be used to understand otherwise intractable parser architectures.
 
 In spite of this, there isn’t a single “parse tree” in the implementation.
@@ -32,6 +32,7 @@ CORE--references-->META
 ```
 
 # Why the split?
+
 A good question here is – why do we need three trees? Why not one?
 
 - Separation of concerns
@@ -41,18 +42,21 @@ A good question here is – why do we need three trees? Why not one?
 To understand that, let’s take a look at what each tree does and is good for.
 
 ## API Tree
+
 This tree is where the public interface is located and where **parser construction** happens. It has fancy types, elaborate parser constructors, and can involve doing a lot of processing work.
 
 ## Meta node
-This is the inspectable version of the tree with the *tree climbing gear*. It has lots of methods for navigating the tree structure, getting all descendants, stuff like that. However, it contains no parser logic at all.
+
+This is the inspectable version of the tree with the _tree climbing gear_. It has lots of methods for navigating the tree structure, getting all descendants, stuff like that. However, it contains no parser logic at all.
 
 That kind of interface would be really out of place as part of the API node and just confuse users who want to build parsers.
 
 ## Core node
+
 Core nodes is where the parsing logic resides. A core node is an object with a single `apply` method, which invokes its parser logic and advances the parsing state. That’s it!
 
-- Functions are deoptimized when they are *polymorphic* — their code puts different-looking objects into the same variables.
+- Functions are deoptimized when they are _polymorphic_ — their code puts different-looking objects into the same variables.
 
 - Core nodes are inherently homogenous — they just consist of an `apply` function. All the parser logic and parameters are wrapped up in closures.
 
-- This lets parser logic avoid the deoptimization penalty that comes with polymorphism. 
+- This lets parser logic avoid the deoptimization penalty that comes with polymorphism.

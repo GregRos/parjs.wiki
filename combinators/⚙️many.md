@@ -1,6 +1,6 @@
 This #⚙️combinator is the primary way for applying a parser repeatedly.
 
-Its base version applies the [[🧩 parser|🧩subject]] parser repeatedly until it [[signal/fail|⛔‍fails]], collecting the results in an array. However, you can use [[🚀booster|boosters]] to change how it works in various ways.
+Its base version applies the [[🧩 parser|🧩subject]] parser repeatedly until it [[signal/fail|⛔‍fails]], collecting the results in an array. However, you can use [[🚀booster|🚀boosters]] to change how it works in various ways.
 
 Parsing will also succeed if the [[🧩 parser|🧩subject]] fails immediately.
 
@@ -15,7 +15,7 @@ string("x").pipe(many()).parse("xxxx"); // ["x", "x", "x", "x"]
 | `string("x")`   | `many()`   | `xxx`      | `["x", "x", "x"]` |
 | `string("abc")` | `many()`   | `"abcabc"` | `["abc", "abc"]`  |
 
-You can use [[🚀booster|boosters]] to configure the parser, enabling advanced functionality like separators and terminators.
+You can use [[🚀booster|🚀boosters]] to configure the parser, enabling advanced functionality like separators and terminators.
 
 ```ts title:many.ts
 import { many, string } from "parjs";
