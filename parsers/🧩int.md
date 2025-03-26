@@ -1,8 +1,3 @@
----
-cssclasses:
----
-#stage-4
-#alpha
 This is the primary #🧩parser for parsing integers in any base. By default, it will parse:
 
 - Integers in base 10
