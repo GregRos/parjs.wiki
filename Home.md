@@ -1,4 +1,4 @@
-This is a development resource for Parjs v2, which is gearing towards a major redesign of the library. This wiki is a work in progress and right now is not entirely readable.
+This is a development resource for Parjs v2, which is gearing towards a major redesign of the library. Some stuff isn't fully fleshed out -- but most of it is there.
 
 v2 comes with more than a few lofty goals. You can read more about how those goals will be achieved here. That said, this isn’t really documentation, so none of it is final.
 
