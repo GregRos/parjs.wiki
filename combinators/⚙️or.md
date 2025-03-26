@@ -18,7 +18,6 @@ int.pipe(or("a string")).parse("a string"); // "a string"
 ```
 
 # or
-
 This [[🚀booster]] lets you add additional alternative parsers to the list of alternatives.
 
 ```ts title:alts.or.ts

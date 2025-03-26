@@ -21,7 +21,6 @@ Combinators are **constructed** using a constructor function which has the same 
 # Types of combinators
 
 ## Object combinators
-
 This is combinator type that’s used by the library. Object combinators are objects with an `apply` method. **This is a change from v1.**
 
 This method accepts the [[🧩 parser&🧩subject]] parser as its only argument and returns the new parser.
@@ -32,11 +31,9 @@ Combinators also have other kinds of members.
 2. Generic [[🚀booster&🚀boosters]] like [[⚙️compose]] that exist on all combinators.
 
 ## Function combinators
-
 A combinator can also just be a function, like in v1. But built-in combinators aren’t functions
 
 # Meta-programming extras
 
 ## is
-
 Each booster constructor is a function that has a function property `is` that just checks whether an object is an instance of the booster in question.

@@ -30,7 +30,6 @@ When you start parsing an input, a stack is created that describes the position 
 4. **Captured range:** This describes the text captured by a parser. It’s used in the visual trace of the failure, when required.
 
 # Capture tracking
-
 Each node in the tree doesn’t always get executed once – in many cases, it gets executed multiple times. This means it has multiple separate **captures** associated with it.
 
 Applying a [[⚙️ combinator]] to a [[🧩 parser]] captures a stack trace, and this trace is associated with the parent node.

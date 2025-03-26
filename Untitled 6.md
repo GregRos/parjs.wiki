@@ -16,11 +16,9 @@ When a [[⚙️ combinator]] is applied to a [[🧩 parser]], creating a **paren
 # Assertions
 
 # [[🚀booster|🚀boosters]] and [[🛠️tuner|🛠️️tuners]]
-
 These instance methods modify [[⚙️ combinator|⚙️combinators]] or [[🧩 parser|🧩parsers]] before one is applied on the other, so they’re not present in the [[parse tree]].
 
 These instance methods modify [[⚙️ combinator|⚙️combinators]] **before** they are applied to [[🧩 parser|🧩parsers]], so they’re not present in the [[parse tree]].
 
 # [[🛠️tuner|🛠️️tuners]]
-
 These instance methods modify [[🧩 parser|🧩parsers]] **before** they are acted on by [[⚙️ combinator|⚙️combinators]], so they’re not present in the [[parse tree]] either.

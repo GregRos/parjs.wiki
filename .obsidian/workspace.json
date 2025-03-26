@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "combinators/⚙️many.md",
+                "file": "parsing characters/🉑char class specifier.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "⚙️many"
+              "title": "🉑char class specifier"
             }
           }
         ]
@@ -254,32 +254,32 @@
   },
   "active": "18525d172b7d3788",
   "lastOpenFiles": [
-    "combinators/⚙️must.md",
+    "parsing characters/🉑char parser.md",
+    "parsers/🧩regexp.md",
+    "parsers/🧩s.md",
+    "parsers/🧩int.md",
+    "parsers/🧩rest.md",
+    "parser/parse tree.md",
+    "parser/parse trace.md",
+    "parser/oldParse.md",
+    "parser/capture tree.md",
+    "parser/🛠️tuner.md",
+    "concepts/debug mode.md",
+    "concepts/parse graph.md",
+    "combinators/⚙️🔦 projection.md",
+    "combinators/⚙️as .. then.md",
+    "combinators/⚙️catch.md",
+    "combinators/⚙️compose.md",
+    "combinators/⚙️map.md",
+    "combinators/⚙️str.md",
+    "combinators/⚙️then.md",
     "combinators/⚙️many.md",
+    "combinators/⚙️must.md",
     "signal/⛔nope.md",
     "⛔‍nope.md",
-    "combinators/⚙️str.md",
     "combinators/⚙️pre.md",
     "combinators/⚙️skip.md",
     "combinators/🚀booster.md",
-    "combinators/⚙️ combinator.md",
-    "signal/signal.md",
-    "parsing characters/🉑char parser.md",
-    "failure.md",
-    "compatibility.md",
-    "Untitled 4.md",
-    "Untitled 2.md",
-    "Untitled 5.md",
-    "Untitled.md",
-    "Performance philsophy.md",
-    "Untitled 6.md",
-    "Untitled 3.md",
-    "parsing characters/Notes.md",
-    "parsing characters/unicode - custom loading.md",
-    "parser/capture tree.md",
-    "parser/user state.md",
-    "parser/parsing state.md",
-    "parser/parse tree.md",
     "api",
     "signal/Forward.dcf"
   ]

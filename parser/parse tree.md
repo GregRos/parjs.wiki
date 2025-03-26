@@ -32,7 +32,6 @@ CORE--references-->META
 ```
 
 # Why the split?
-
 A good question here is – why do we need three trees? Why not one?
 
 - Separation of concerns
@@ -42,17 +41,14 @@ A good question here is – why do we need three trees? Why not one?
 To understand that, let’s take a look at what each tree does and is good for.
 
 ## API Tree
-
 This tree is where the public interface is located and where **parser construction** happens. It has fancy types, elaborate parser constructors, and can involve doing a lot of processing work.
 
 ## Meta node
-
 This is the inspectable version of the tree with the _tree climbing gear_. It has lots of methods for navigating the tree structure, getting all descendants, stuff like that. However, it contains no parser logic at all.
 
 That kind of interface would be really out of place as part of the API node and just confuse users who want to build parsers.
 
 ## Core node
-
 Core nodes is where the parsing logic resides. A core node is an object with a single `apply` method, which invokes its parser logic and advances the parsing state. That’s it!
 
 - Functions are deoptimized when they are _polymorphic_ — their code puts different-looking objects into the same variables.

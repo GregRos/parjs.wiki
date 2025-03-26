@@ -1,5 +1,4 @@
 #stage-4
-
 This #🧩parser parses strings and maps them to boolean values, `true` and `false`. By default, it will parse the strings `"true"` and `"false"`.
 
 ```ts title:boolean.ts

@@ -7,7 +7,6 @@ The API node contains all the public API members:
 - The [[🛠️pipe]] tuners too.
 
 ## Polymorphic
-
 The API node is the only node which is allowed to be **polymorphic.** This means having separate classes for each node type and having separate members for each type.
 
 That includes:
@@ -16,7 +15,6 @@ That includes:
 2. Other [[🧩 parser|🧩parsers]] as inputs, such as [[🧩 parser|🧩terminator]] and [[🧩 parser|🧩separator]] parsers, as private properties.
 
 ## Strongly typed public API
-
 The API node is strongly typed for the benefit of users. I mean, [[core-node]] is also strongly typed, but that one is just a closure so it doesn’t have much typing going on.
 
 Meanwhile, [[meta-node]] is _not strongly typed_ and makes use of JavaScript’s dynamic nature. This means things like type assertions, `any` typed, and so on, will be common there.
@@ -26,7 +24,6 @@ While the API node is strongly typed on the outside, it also makes use of advanc
 This means while the API of the API node is strongly typed, the body of that node will probably end up using type assertions.
 
 ## Advanced signatures
-
 The API node has _advanced TypeScript signatures_, which means using stuff like:
 
 - Conditionals
@@ -56,7 +53,6 @@ function veryComplicatedReturnType<T>(x: T): Complex<T> {
 ```
 
 ## Clean API
-
 The public API exposed by an API node should be clear of infrastructure members like properties that input parsers.
 
 Only the following API members should be exposed:
@@ -74,7 +70,6 @@ For this reason, API parsers should hide away internal members. This trumps stro
 - It can then be accessed in runtime code using `pSubject["property"]`
 
 ### Lookup types?
-
 Something like this:
 
 ```ts
@@ -111,7 +106,6 @@ Note that in some cases, it’s possible to do some of these things with inferre
 We also have a lot more freedom with regard to the types we can embed.
 
 # Construction
-
 An API node is responsible for constructing the other types of nodes:
 
 - [[core-node]]

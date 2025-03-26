@@ -24,7 +24,6 @@ int.pipe(
 ```
 
 # callback inputs
-
 The callback inputs depend on the stage at which the callback is invoked. They generally consist of:
 
 1. The parser result, if available, or a failure object.
@@ -45,7 +44,6 @@ In principle the callee can modify the state object. This leads to undefined beh
 | `panic`  | `failSignal`, `parsingState` |
 
 # 🚀filter
-
 This [[🚀booster]] lets you set a predicate. The callback will be invoked only if it returns true. Think of it like a conditional breakpoint. It receives the same inputs as the main callback.
 
 ```ts title:each.condition.ts

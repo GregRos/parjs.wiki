@@ -3,7 +3,6 @@ The parse tree can be seen as three separate trees, each with its own kind of no
 While we are talking about three different objects here, the way these objects are represented using classes differs. We’ll talk about that a bit more later on.
 
 # API node
-
 This is what the casual user sees when they are constructing parsers.
 
 The API node contains all the publicly documented members:
@@ -13,11 +12,9 @@ The API node contains all the publicly documented members:
 - The [[🛠️pipe]] tuners too.
 
 ## A constructor
-
 The API
 
 ## Polymorphic
-
 The API node is the only node which is allowed to be **polymorphic.** This means having separate classes for each node type and having separate members for each type.
 
 That includes:

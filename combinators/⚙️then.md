@@ -19,7 +19,6 @@ int.pipe(then(" + ", int)).parse("1 + 2"); // [1, " + ", 2]
 ![[failure]]
 
 # then
-
 This [[🚀booster]] extends the sequence with additional of parsers. These parsers work just like the inputs to the combinator.
 
 ```ts title:then.then.ts
@@ -29,7 +28,6 @@ int.pipe(then(" + ").then(int)).parse("1 + 1"); // [1, " + ", 1]
 ```
 
 # skip
-
 This [[🚀booster]] lets you specify one or more parsers that are applied in sequence, but the results of which are discarded. .
 
 ```ts title:then.skip.ts
@@ -43,7 +41,6 @@ int
 For a combinator that does this, see [[⚙️skip]]
 
 # pick
-
 This [[🚀booster]] lets you pick out one or more specific results by index, with support for negative indexing.
 
 ```ts title:then.only.ts
@@ -61,7 +58,6 @@ int
 Note that this [[🚀booster]] won’t change the order of the results, even if you give the indexes out of order.
 
 # without
-
 This [[🚀booster]] lets you discard some of the results by index.
 
 ```ts title:then.discard.ts
@@ -75,7 +71,6 @@ int
 ```
 
 # sepBy
-
 This [[🚀booster]] lets you apply a [[🧩 parser|🧩separator]] between every two parsers in the sequence. Its results are discarded.
 
 ![[sep-failure]]
