@@ -8,133 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "5f778de535da3818",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "parser/parser.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "parser"
-            }
-          },
-          {
-            "id": "383d86acebe63a1b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "nodes types/API Node.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "API Node"
-            }
-          },
-          {
-            "id": "dd3b7e5d17edd912",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "parser/internal/parser core.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "parser core"
-            }
-          },
-          {
             "id": "18525d172b7d3788",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "combinators/🚀booster.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "🚀booster"
-            }
-          },
-          {
-            "id": "9fcd7313b497bdf0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "combinators/⚙️ combinator.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "⚙️ combinator"
-            }
-          },
-          {
-            "id": "623de7633b593ab8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "combinators/🚀booster.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "🚀booster"
-            }
-          },
-          {
-            "id": "04e9b524f796040c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "parsing characters/🉑char class specifier.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "🉑char class specifier"
-            }
-          },
-          {
-            "id": "4e0b53913754ca9c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "signal/signal.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "signal"
-            }
-          },
-          {
-            "id": "fcfbce67e829db26",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "combinators/⚙️ combinator.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "⚙️ combinator"
-            }
-          },
-          {
-            "id": "e0b823aca78aac78",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -146,23 +20,8 @@
               "icon": "lucide-file",
               "title": "⚙️many"
             }
-          },
-          {
-            "id": "edf2fedd29c0e233",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "combinators/⚙️then.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "⚙️then"
-            }
           }
-        ],
-        "currentTab": 8
+        ]
       }
     ],
     "direction": "vertical"
@@ -393,12 +252,20 @@
       }
     ]
   },
-  "active": "fcfbce67e829db26",
+  "active": "18525d172b7d3788",
   "lastOpenFiles": [
+    "combinators/⚙️must.md",
+    "combinators/⚙️many.md",
+    "signal/⛔nope.md",
+    "⛔‍nope.md",
+    "combinators/⚙️str.md",
+    "combinators/⚙️pre.md",
+    "combinators/⚙️skip.md",
+    "combinators/🚀booster.md",
+    "combinators/⚙️ combinator.md",
+    "signal/signal.md",
     "parsing characters/🉑char parser.md",
     "failure.md",
-    "combinators/⚙️skip.md",
-    "combinators/⚙️ combinator.md",
     "compatibility.md",
     "Untitled 4.md",
     "Untitled 2.md",
@@ -413,14 +280,6 @@
     "parser/user state.md",
     "parser/parsing state.md",
     "parser/parse tree.md",
-    "signal/Upgrading failure.md",
-    "signal/signal.md",
-    "signal/okay.md",
-    "signal/⛔nope.md",
-    "signal/fail.md",
-    "signal/fail philosophy.md",
-    "parser/parse trace.md",
-    "parser/oldParse.md",
     "api",
     "signal/Forward.dcf"
   ]

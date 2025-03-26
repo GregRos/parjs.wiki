@@ -4,7 +4,7 @@ This #⚙️combinator lets you parse alternative inputs.
 It receives one or more parsers.
 
 - It first applies the [[🧩 parser|🧩subject]] parser.
-- If that parser [[signal/fail|⛔‍fails]], it will apply the first alternative parser.
+- If that parser [[⛔‍nope|⛔‍nopes]] it will apply the first alternative parser.
 - If the parser failed too, it will apply the next alternative parser.
 - If none of the parsers [[okay|✅okay]], parsing will [[signal/fail|fail]].
 - If a parser [[panic|😬‍Panics]], parsing will panic.

@@ -4,7 +4,7 @@ aliases:
 ---
 
 #stage-0
-A #🛠️tuner is an _instance method_ defined on a [[🧩 parser]] that returns another parser . True for their name, [[🛠️tuner|️tuners]] let you tweak a parser to your liking, enabling some options or disabling others.
+A #🛠️tuner is an _instance method_ defined on a [[🧩 parser]] that returns another parser . True for their name, [[🛠️tuner|🛠️️tuners]] let you tweak a parser to your liking, enabling some options or disabling others.
 
 # Global tuners
 

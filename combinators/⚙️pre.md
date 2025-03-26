@@ -10,8 +10,7 @@ import { int, map } from "parjs";
 int.parse(pre("abc")).parse("abc123"); // ["abc", 123]
 ```
 
-# pre (pArg)
-
+# 🚀 pre
 Applies another parser before the last prefix.
 
 ```ts title:between.one.ts
