@@ -34,3 +34,5 @@ This parser recognizes the following [[🉑char class specifier|🉑class specif
 The parser is implemented using a single binary data block (`Int32Array`) consisting of four 32-bit integers. 
 
 Each bit is used to indicate whether the corresponding char is part of the parser’s char class
+
+

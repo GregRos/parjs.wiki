@@ -40,7 +40,7 @@ mapping(
 ```
 
 # 🛠️also
-This [[🛠️tuner]] lets you expand the mapping with additional entries.
+This [[🛠️ tuner]] lets you expand the mapping with additional entries.
 
 ```ts title:mapping.also.ts
 import { mapping } from "parjs";

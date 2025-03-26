@@ -6,7 +6,7 @@ The [[parse tree]] is a tree-like structure that you construct when you apply [[
 The parse tree is an important concept:
 
 - It guides control flow and creates a link between the parser’s structure and user code.
-- It describes how [[😬⛔Failure propogation|failures are propagated]].
+- It describes how [[😬⛔failure propogation|failures are propagated]].
 - It can be used to understand otherwise intractable parser architectures.
 
 In spite of this, there isn’t a single “parse tree” in the implementation.

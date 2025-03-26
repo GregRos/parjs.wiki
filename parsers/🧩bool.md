@@ -30,7 +30,7 @@ bool(
 ```
  %%
 # bool
-This [[🛠️tuner]] lets you add more variations using the same signature as the constructor.
+This [[🛠️ tuner]] lets you add more variations using the same signature as the constructor.
 
 ```ts title:boolean.also.ts
 bool("on", "off")

@@ -28,7 +28,7 @@ This method accepts the [[🧩 parser&🧩subject]] parser as its only argument 
 Combinators also have other kinds of members.
 
 1. Combinator-specific boosters that change how it works.
-2. Generic [[🚀booster&🚀boosters]] like [[⚙️compose]] that exist on all combinators.
+2. Generic [[🚀booster&🚀boosters]] like [[🚀compose]] that exist on all combinators.
 
 ## Function combinators
 A combinator can also just be a function, like in v1. But built-in combinators aren’t functions

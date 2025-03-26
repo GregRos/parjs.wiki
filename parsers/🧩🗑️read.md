@@ -1,4 +1,4 @@
-This #🧩parser reads a fixed-length string from the input and returns it. It supports [[🛠️tuner|🛠️tuners]] that can restrict it to certain kinds of characters.
+This #🧩parser reads a fixed-length string from the input and returns it. It supports [[🛠️ tuner|🛠️tuners]] that can restrict it to certain kinds of characters.
 
 Although this parser parses characters, it’s not a [[🉑char parser]]. Users should be discouraged from using it.
 
@@ -6,7 +6,6 @@ Although this parser parses characters, it’s not a [[🉑char parser]]. Users 
 - Compatibility with previous versions of Parjs.
 - For internal use, like parsing [[🉑char class specifier]] — can’t use char parsers to parse themselves.
 - For testing combinators, avoiding the complexities of [[🉑char parser|🧩char parsers]].
-
 
 ```ts title:read.ts
 import {read} from "parjs"

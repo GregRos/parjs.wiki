@@ -9,12 +9,12 @@ aliases:
   - terminators
 ---
 
-A #🧩parser is an object that parses text and returns a result. In addition, parsers may also define [[🛠️tuner|🛠️️tuners]] that configure the parser instance without adding to the [[parse tree]].
+A #🧩parser is an object that parses text and returns a result. In addition, parsers may also define [[🛠️ tuner|🛠️️tuners]] that configure the parser instance without adding to the [[parse tree]].
 
 In Parjs, parsers are assignable to the interface `Parjser<R>`. However, they’re not classes, so the `implements` mechanism is not used for this purpose.
 
 # TypeScript type of a parser
-Unlike in v1, parsers are strongly-typed. So a combinator such as [[⚙️many]] will return a parser of the type `Many<R>` rather than `Parjser<R[]>` or similar. [[🛠️tuner|🛠️️tuners]] may return different types than the base parser.
+Unlike in v1, parsers are strongly-typed. So a combinator such as [[⚙️many]] will return a parser of the type `Many<R>` rather than `Parjser<R[]>` or similar. [[🛠️ tuner|🛠️️tuners]] may return different types than the base parser.
 
 The types of parsers are expected to use TypeScript to its fullest extent, using all available type information to provide the best experience for the user.
 

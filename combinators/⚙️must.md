@@ -28,8 +28,8 @@ int
   .parse(99);
 ```
 
-# must
-This [[🛠️tuner]] lets you add another assertion predicate.
+# 🚀must
+This [[🛠️ tuner]] lets you add another assertion predicate.
 
 ```ts
 int.pipe(

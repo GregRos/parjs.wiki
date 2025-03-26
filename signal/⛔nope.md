@@ -13,4 +13,4 @@ For example, the [[⚙️many]] combinator applies a [[🧩 parser|🧩subject]]
 While a [[⛔nope]] can be a normal part of parsing, that’s only true if specific combinators are used to handle the signal. An unhandled nope will cause a parser to reject the input.
 
 # Cascading nopes
-Some combinators, such as [[⚙️then]], actually make failures worse. Based on their internal logic, they can upgrade a [[⛔nope]] into a [[panic]], which is harder to recover from.
+Some combinators, such as [[⚙️then]], actually make failures worse. Based on their internal logic, they can upgrade a [[⛔nope]] into a [[😬panic]], which is harder to recover from.
