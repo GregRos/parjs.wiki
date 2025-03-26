@@ -5,9 +5,9 @@ aliases:
   - combinated parser
 ---
 
-A #⚙️combinator is an operator that creates a new parser based on a [[🧩 parser&🧩subject]] parser, parameters, and other input parsers like [[🧩 parser&separators]] and [[🧩 parser&terminators]].
+A #⚙️combinator is an operator that creates a new parser based on a [[🧩subject|🧩 parser]] parser, parameters, and other input parsers like [[separators|🧩 parser]] and [[terminators|🧩 parser]].
 
-Applying a [[⚙️ combinator]] to a subject parser returns a [[parser node]] with the [[🧩 parser&🧩subject]] and other parsers as child nodes. This means combinators introduce overhead, but they’re also the glue that allows you to construct more complex parsers.
+Applying a [[⚙️ combinator]] to a subject parser returns a [[parser node]] with the [[🧩subject|🧩 parser]] and other parsers as child nodes. This means combinators introduce overhead, but they’re also the glue that allows you to construct more complex parsers.
 
 Each application of a combinator **creates a single parse node.** This is due to several reasons:
 
@@ -23,12 +23,12 @@ Combinators are **constructed** using a constructor function which has the same 
 ## Object combinators
 This is combinator type that’s used by the library. Object combinators are objects with an `apply` method. **This is a change from v1.**
 
-This method accepts the [[🧩 parser&🧩subject]] parser as its only argument and returns the new parser.
+This method accepts the [[🧩subject|🧩 parser]] parser as its only argument and returns the new parser.
 
 Combinators also have other kinds of members.
 
 1. Combinator-specific boosters that change how it works.
-2. Generic [[🚀booster&🚀boosters]] like [[🚀compose]] that exist on all combinators.
+2. Generic [[🚀boosters|🚀booster]] like [[🚀compose]] that exist on all combinators.
 
 ## Function combinators
 A combinator can also just be a function, like in v1. But built-in combinators aren’t functions
