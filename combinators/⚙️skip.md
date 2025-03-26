@@ -1,6 +1,6 @@
 #stage-4
 #alpha
-This #⚙️combinator lets you apply parsers in a sequence, while keeping only the results of the first ([[🧩 parser|🧩subject]]) parser.
+This #⚙️combinator lets you apply parsers in a sequence, while keeping only the results of the first ([[🧩subject|🧩 parser]]) parser.
 
 ```ts title:skip.ts
 import { skip, int } from "parjs";
@@ -18,7 +18,7 @@ int.pipe(skip("...").skip("?")).parse("1...?");
 ```
 
 # 🚀 sepBy
-This [[🚀booster]] applies a [[🧩 parser|🧩separator]] between every two parser applications.
+This [[🚀booster]] applies a [[🧩separator|🧩 parser]] between every two parser applications.
 
 ```ts title:skip.sepBy.ts
 import {int, skip} from "parjs"

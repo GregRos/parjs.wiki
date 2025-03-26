@@ -4,7 +4,7 @@ This is a [[🉑char parser]] that parses a single ASCII character, or a single 
 
 This gives it a **char set** of 129 characters.
 # Supported specifiers
-This parser recognizes the following [[🉑char class specifier|🉑class specifiers]]:
+This parser recognizes the following [[🉑class specifiers|🉑char class specifier]]:
 
 | Specifier     | Description                          | RegExp           |
 | ------------- | ------------------------------------ | ---------------- |

@@ -6,9 +6,9 @@ This wrapper is also expected to provide user-facing such as:
 1. Formatting error messages
 2. Visualizing the [[parse trace]] and [[capture tree]].
 
-There is a division of responsibility between the [[parser core]] and the API wrapper. This is to make writing [[custom parser|custom parsers]] easier, as users will only need to implement the parser’s logic and allow the library to provide those other services.
+There is a division of responsibility between the [[parser core]] and the API wrapper. This is to make writing [[custom parsers|custom parser]] easier, as users will only need to implement the parser’s logic and allow the library to provide those other services.
 
-Alternatively, users can create a custom wrapper type and use it with the built-in [[parser core|parser cores]]. 
+Alternatively, users can create a custom wrapper type and use it with the built-in [[parser cores|parser core]]. 
 
 These benefits will of course also apply to library development and maintenance. People who just want to work on parsers will be able to do that, while people who want to improve the interface can work on the wrappers instead.
 # Core VS type

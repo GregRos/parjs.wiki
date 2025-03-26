@@ -3,7 +3,7 @@ This is what the casual user sees when they are constructing parsers. It both re
 The API node contains all the public API members:
 
 - The [[parse]] and [[safeParse]] methods.
-- The [[🛠️ tuner|🛠️️tuners]] of a given parser type.
+- The [[🛠️️tuners|🛠️ tuner]] of a given parser type.
 - The [[🛠️pipe]] tuners too.
 
 ## Polymorphic
@@ -11,8 +11,8 @@ The API node is the only node which is allowed to be **polymorphic.** This means
 
 That includes:
 
-1. [[🛠️ tuner|🛠️️tuners]]
-2. Other [[🧩 parser|🧩parsers]] as inputs, such as [[🧩 parser|🧩terminator]] and [[🧩 parser|🧩separator]] parsers, as private properties.
+1. [[🛠️️tuners|🛠️ tuner]]
+2. Other [[🧩parsers|🧩 parser]] as inputs, such as [[🧩terminator|🧩 parser]] and [[🧩separator|🧩 parser]] parsers, as private properties.
 
 ## Strongly typed public API
 The API node is strongly typed for the benefit of users. I mean, [[core-node]] is also strongly typed, but that one is just a closure so it doesn’t have much typing going on.
@@ -58,7 +58,7 @@ The public API exposed by an API node should be clear of infrastructure members 
 Only the following API members should be exposed:
 
 1. The [[parse]] and [[safeParse]] methods.
-2. Relevant [[🛠️ tuner|🛠️️tuners]].
+2. Relevant [[🛠️️tuners|🛠️ tuner]].
 3. A single member called `node` that gives access to the [[meta-node]].
 4. A symbol property called `[@TYPES]`that contains associated types as well as type parameter values to be used in **lookup types.**
 

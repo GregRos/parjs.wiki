@@ -1,6 +1,6 @@
 This #⚙️combinator applies several parsers in sequence and returns the results as a dictionary object.
 
-To apply it, you begin with the [[⚙️as .. then]] combinator, giving it a name for the result of the [[🧩 parser|🧩subject]] parser. By itself, this will just project the result into an object with a single key.
+To apply it, you begin with the [[⚙️as .. then]] combinator, giving it a name for the result of the [[🧩subject|🧩 parser]] parser. By itself, this will just project the result into an object with a single key.
 
 ```ts
 import { int, label } from "parjs";
@@ -8,7 +8,7 @@ import { int, label } from "parjs";
 int.pipe(as("L")).parse("1"); // {L: 1}
 ```
 
-This begins a sequence you can continue with several [[🚀booster|🚀boosters]].
+This begins a sequence you can continue with several [[🚀boosters|🚀booster]].
 
 # 🚀then
 This [[🚀booster]] extends the sequence with another parser to apply, placing its result under the key `sName`.
@@ -31,7 +31,7 @@ int.pipe(as("L").skip(" + ").then("R", int)).parse("1 + 1"); // {L: 1, R: 1}
 ```
 
 # 🚀at
-This [[🚀booster]] works like the [[⚙️then#at]] booster. You give it the name of a result and it [[⚙️🔦 projection|projects]] the output into that result, discarding the rest.
+This [[🚀booster]] works like the [[⚙️then#at]] booster. You give it the name of a result and it [[projects|⚙️🔦 projection]] the output into that result, discarding the rest.
 
 ```ts title:as_then.at.ts
 import {as, int} from "parjs
@@ -72,7 +72,7 @@ int.pipe(as("first").then("second", int).sepBy(" + ")).parse("1 + 1"); // {first
 ```
 
 # 🚀collect
-This [[🚀booster]] is the inverse of the [[⚙️then#as]] booster, and lets you discard the names of the parsers, turning the combinator into an equivalent [[⚙️then]] combinator. This includes parsers introduced using the other [[🚀booster|🚀boosters]].
+This [[🚀booster]] is the inverse of the [[⚙️then#as]] booster, and lets you discard the names of the parsers, turning the combinator into an equivalent [[⚙️then]] combinator. This includes parsers introduced using the other [[🚀boosters|🚀booster]].
 
 ```ts title:as_then.collect.ts
 int.pipe(as("L").skip(" + ").then("R", int).collect()).parse("1 + 1"); // {L: 1, R: 1}

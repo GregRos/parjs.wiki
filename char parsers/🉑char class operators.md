@@ -1,9 +1,9 @@
-[[🉑char class specifier|char classes]] are constructed by combining [[🉑char class specifier]] with Boolean operators. These operators are actually [[🛠️ tuner|🛠️tuners]] defined on the char parsers themselves.
+[[char classes|🉑char class specifier]] are constructed by combining [[🉑char class specifier]] with Boolean operators. These operators are actually [[🛠️tuners|🛠️ tuner]] defined on the char parsers themselves.
 
-Although different char parsers support different [[🉑char class specifier|🉑class specifiers]], they should support the same operators because they’re applicable to every char set.
+Although different char parsers support different [[🉑class specifiers|🉑char class specifier]], they should support the same operators because they’re applicable to every char set.
 
 # 🛠️and
-This [[🛠️ tuner]] intersects the [[🧩 parser|subject]] char class with one or more input classes. Each argument can be either a [[🉑char class specifier]] or another [[🉑char parser]] instance of the same type, which represents the character class it parses.
+This [[🛠️ tuner]] intersects the [[subject|🧩 parser]] char class with one or more input classes. Each argument can be either a [[🉑char class specifier]] or another [[🉑char parser]] instance of the same type, which represents the character class it parses.
 
 ```ts
 // Parse a-z:
@@ -40,7 +40,7 @@ const notAF = letter.not("[a-f]")
 ```
 
 # 🛠️ invert
-This [[🛠️ tuner]] returns a parser with an inverted char class. That is, it will [[⛔nope]] every character accepted by the [[🧩 parser|subject]].
+This [[🛠️ tuner]] returns a parser with an inverted char class. That is, it will [[⛔nope]] every character accepted by the [[subject|🧩 parser]].
 
 This inversion happens relative to the parser’s **char set**. 
 

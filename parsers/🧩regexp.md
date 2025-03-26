@@ -1,7 +1,7 @@
 #stage-4
 This #🧩parser takes a regexp input. It will try to apply the regular expression **at the current position**, yielding the JS Match object.
 
-If the regular expressions fails to match, the parser [[⛔‍nope|⛔‍nopes]].
+If the regular expressions fails to match, the parser [[⛔‍nopes|⛔‍nope]].
 
 ```ts title:regexp.ts
 import { regexp } from "parjs";

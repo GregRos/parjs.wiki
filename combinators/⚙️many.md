@@ -1,8 +1,8 @@
 This #⚙️combinator is the primary way for applying a parser repeatedly.
 
-Its base version applies the [[🧩 parser|🧩subject]] parser repeatedly until it [[⛔nope|⛔‍nopes]]  collecting the results in an array. However, you can use [[🚀booster|🚀boosters]] to change how it works in various ways.
+Its base version applies the [[🧩subject|🧩 parser]] parser repeatedly until it [[⛔‍nopes|⛔nope]]  collecting the results in an array. However, you can use [[🚀boosters|🚀booster]] to change how it works in various ways.
 
-Parsing will also succeed if the [[🧩 parser|🧩subject]] fails immediately.
+Parsing will also succeed if the [[🧩subject|🧩 parser]] fails immediately.
 
 ```ts title:many.ts
 import { many, string } from "parjs";
@@ -15,7 +15,7 @@ string("x").pipe(many()).parse("xxxx"); // ["x", "x", "x", "x"]
 | `string("x")`   | `many()`   | `xxx`      | `["x", "x", "x"]` |
 | `string("abc")` | `many()`   | `"abcabc"` | `["abc", "abc"]`  |
 
-You can use [[🚀booster|🚀boosters]] to configure the parser, enabling advanced functionality like separators and terminators.
+You can use [[🚀boosters|🚀booster]] to configure the parser, enabling advanced functionality like separators and terminators.
 
 ```ts title:many.ts
 import { many, string } from "parjs";
@@ -24,9 +24,9 @@ string("x").pipe(many).parse("xxxx"); // ["x", "x", "x", "x"]
 ```
 
 # sepBy
-Applies [[🧩 parser|🧩separator]] between every two successful applications of the parser.
+Applies [[🧩separator|🧩 parser]] between every two successful applications of the parser.
 
-- If the seperator [[⛔‍nope|⛔‍nopes]] parsing will stop, yielding the accumulated results.
+- If the seperator [[⛔‍nopes|⛔‍nope]] parsing will stop, yielding the accumulated results.
 
 ```ts title:many.sepBy.ts
 import { many, int } from "parjs";
@@ -48,10 +48,10 @@ And its result becomes the value accumulated by the `many` combinator, instead o
 
 If no result selector is specified, the separator result is discarded.
 # till
-Attempts to apply [[🧩 parser|🧩terminator]] after every successful application of the subject.
+Attempts to apply [[🧩terminator|🧩 parser]] after every successful application of the subject.
 
-- If the terminator [[okay|‍‍‍‍‍‍‍✅‍okays]], the [[⚙️many]] will finish parsing early and yield its accumulated results. The result of the terminator is discarded.
-- If the terminator [[⛔‍nope|⛔‍nopes]] the subject parser will continue to be applied.
+- If the terminator [[‍‍‍‍‍‍‍✅‍okays|okay]], the [[⚙️many]] will finish parsing early and yield its accumulated results. The result of the terminator is discarded.
+- If the terminator [[⛔‍nopes|⛔‍nope]] the subject parser will continue to be applied.
 
 ```ts title:many.till.ts
 import { string, many } from "parjs";
@@ -86,7 +86,7 @@ string("x").pipe(many.atLeast(2)).pipe("x"); // PANIC!
 ```
 
 # atMost
-Sets a maximum number of times the [[🧩 parser|🧩subject]] will be applied.
+Sets a maximum number of times the [[🧩subject|🧩 parser]] will be applied.
 
 This booster guarantees that the result will be at most `iMax` items long.
 
@@ -97,7 +97,7 @@ string("x").pipe(many.atMost(3), then("x")).parse("xxxx"); // [["x", "x", "x"], 
 ```
 
 # filter
-This [[🚀booster]] lets you apply a predicate on each value returned by the [[🧩 parser|🧩subject]].
+This [[🚀booster]] lets you apply a predicate on each value returned by the [[🧩subject|🧩 parser]].
 
 If the predicate returns `false` for a value, it won’t appear in the results list. This can also restrict the type of the result.
 

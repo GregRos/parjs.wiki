@@ -1,4 +1,4 @@
-The [[parse tree]] is a tree-like structure that you construct when you apply [[⚙️ combinator|️combinators]] to [[🧩 parser|🧩parsers]]. It’s the parser equivalent of a [call graph](https://en.wikipedia.org/wiki/Call_graph).
+The [[parse tree]] is a tree-like structure that you construct when you apply [[️combinators|⚙️ combinator]] to [[🧩parsers|🧩 parser]]. It’s the parser equivalent of a [call graph](https://en.wikipedia.org/wiki/Call_graph).
 
 - The **leaf nodes** of this structure are basic parsers, like [[🧩int]], [[🉑ascii]], and [[🧩float]].
 - The **parent nodes** are combinators such as [[⚙️map]], [[⚙️many]], and [[⚙️then]].
@@ -6,7 +6,7 @@ The [[parse tree]] is a tree-like structure that you construct when you apply [[
 The parse tree is an important concept:
 
 - It guides control flow and creates a link between the parser’s structure and user code.
-- It describes how [[😬⛔failure propogation|failures are propagated]].
+- It describes how [[failures are propagated|😬⛔failure propogation]].
 - It can be used to understand otherwise intractable parser architectures.
 
 In spite of this, there isn’t a single “parse tree” in the implementation.

@@ -4,7 +4,7 @@ aliases:
   - 🉑class specifiers
 ---
 
-[[🉑char parser|🧩char parsers]] accept chars based on their **char class**. These char classes are constructed using [[🉑char class specifier]] for built-in classes, together with [[🉑char class operators]], which combine those classes.
+[[🧩char parsers|🉑char parser]] accept chars based on their **char class**. These char classes are constructed using [[🉑char class specifier]] for built-in classes, together with [[🉑char class operators]], which combine those classes.
 
 Different parsers support different char class specifiers. Even when two char parsers support the same specifier, they will map it to different sets of characters.
 
@@ -34,7 +34,7 @@ There are two kinds of specifiers:
 
 1. Constant specifiers, such as `letter`.
 2. Pattern specifiers, such as `[A-Z]`, that can be used to construct different char classes.
-3. Should not require [[#Escaping?|escaping]], as it’s not supported.
+3. Should not require [[escaping|#Escaping?]], as it’s not supported.
 
 While these specifiers mean somewhat different things to each char parser, char parsers should strive to use the same names and/or syntax when defining their char classes. 
 

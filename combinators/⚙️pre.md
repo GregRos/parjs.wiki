@@ -1,7 +1,7 @@
 #stage-4
 #alpha
 #loose-sequence
-This #⚙️combinator applies the [[🧩 parser|🧩subject]] parser after a [[🧩 parser|prefix]], returning the results of both in an array.
+This #⚙️combinator applies the [[🧩subject|🧩 parser]] parser after a [[prefix|🧩 parser]], returning the results of both in an array.
 
 Unlike [[⚙️then]], this is a #loose-sequence parser, which means that either can [[⛔nope]] without emitting [[panic#strict-sequence-broken]].
 

@@ -5,7 +5,7 @@ aliases:
 
 A #🚀booster is an **instance method** defined on the [[⚙️ combinator]] object itself. It’s used to transform the combinator before it’s applied to the parser.
 
-Applying a [[⚙️ combinator]] is applied to a [[🧩 parser]]. Since [[🚀booster|🚀boosters]] are called before this happens, they don’t produce extra nodes. Instead, they just change what the node that the combinator creates once it’s applied.
+Applying a [[⚙️ combinator]] is applied to a [[🧩 parser]]. Since [[🚀boosters|🚀booster]] are called before this happens, they don’t produce extra nodes. Instead, they just change what the node that the combinator creates once it’s applied.
 
 Boosters come in several flavors:
 
@@ -26,7 +26,7 @@ import { or } from "parjs";
 int.pipe(or("a string").or("another string")).parse("another string"); // "another string"
 ```
 
-This kind of booster exists on most [[⚙️ combinator|️combinators]], since there is no overhead involved with this action, nor does calling the booster add any more complexity to its type.
+This kind of booster exists on most [[️combinators|⚙️ combinator]], since there is no overhead involved with this action, nor does calling the booster add any more complexity to its type.
 
 If it exists, this booster has the same name as the combinator, or a related name.
 
@@ -35,7 +35,7 @@ If it exists, this booster has the same name as the combinator, or a related nam
 - The [[⚙️map#map]] booster, which lets you apply a projection on top of a previous one.
 
 # Enabling extra functionality
-The [[⚙️many]] combinator lets you apply a [[🧩 parser|🧩subject]] repeatedly until it fails. Its [[⚙️many#sepBy]] booster lets you specify another parser to act as a separator, enriching the base combinator’s functionality.
+The [[⚙️many]] combinator lets you apply a [[🧩subject|🧩 parser]] repeatedly until it fails. Its [[⚙️many#sepBy]] booster lets you specify another parser to act as a separator, enriching the base combinator’s functionality.
 
 # Doing most of the work
 The [[⚙️as .. then]] combinator lets you build a sequence of named parsers, and then get all of their results by name.

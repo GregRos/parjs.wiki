@@ -7,10 +7,10 @@ Also, the [[compatibility]] import is meant to bridge the two.
 Has a much more restrictive default configuration and you can’t change the base of the number.
 
 # `manySepBy`
-All `manyX` combinators are integrated into [[⚙️many]] as [[🚀booster|🚀boosters]], for example [[⚙️many#sepBy]].
+All `manyX` combinators are integrated into [[⚙️many]] as [[🚀boosters|🚀booster]], for example [[⚙️many#sepBy]].
 
 # Character parsing
-All character-based parsers work very differently and are inherently incompatible. Same with parsers that parse strings of specific lengths. See [[🉑char parser|char parsers]] for more information about this.
+All character-based parsers work very differently and are inherently incompatible. Same with parsers that parse strings of specific lengths. See [[char parsers|🉑char parser]] for more information about this.
 
 The [[🧩🗑️read]] parser is a hold over from the previous system, but it’s deprecated on release. It doesn’t have the name of a previous parser on purpose.
 
@@ -21,7 +21,7 @@ These are gone.
 - `qthen` can be replaced using [[⚙️then]] and boosters like [[⚙️then#at]], [[⚙️then#pick]] and so on.
 
 # combinators – no longer functions
-This is detailed in [[⚙️ combinator|️combinators]].
+This is detailed in [[️combinators|⚙️ combinator]].
 
 The built-in combinators offered by the library will no longer be functions, as the function API interferes with the special combinator API I want to put on them.
 
@@ -32,7 +32,7 @@ This is a breaking change, since a user might have some code that invokes a comb
 # Result type
 The result type has changed. It’s actually been split into two different things:
 
-1. The [[signal]], which is a result sent and received by [[parser core|parser cores]]. There are 4 types of signals, just like the current system.
+1. The [[signal]], which is a result sent and received by [[parser cores|parser core]]. There are 4 types of signals, just like the current system.
    1. However, the names are different. See the table below.
    2. The `kind` of the signal is a numeric enum rather than a string.
    3. Emojis are different.

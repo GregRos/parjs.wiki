@@ -1,4 +1,4 @@
-This #⚙️combinator returns a parser that behaves like the [[🧩 parser|🧩subject]], while also invoking a callback every time the parser is applied. The callback receives diagnostic information together with the result of the applied parser (if any).
+This #⚙️combinator returns a parser that behaves like the [[🧩subject|🧩 parser]], while also invoking a callback every time the parser is applied. The callback receives diagnostic information together with the result of the applied parser (if any).
 
 [[⚙️each]] accepts either:
 
@@ -10,9 +10,9 @@ It will invoke a callback each time the parser is applied. If the stage is passe
 | Stage    | Description                                        |
 | -------- | -------------------------------------------------- |
 | `okay`   | **After an [[‍‍‍‍‍‍‍okay]]. This is the default.** |
-| `before` | Before [[🧩 parser\|🧩subject]] is applied.        |
+| `before` | Before [[🧩subject|🧩 parser\]] is applied.        |
 | `nope`   | After a [[⛔‍Fail]]                                |
-| `panic`  | After a [[panic\|😬‍panic]]                        |
+| `panic`  | After a [[😬‍panic|panic\]]                        |
 
 ```ts
 import { int, each } from "parjs";

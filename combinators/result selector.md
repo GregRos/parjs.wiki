@@ -4,7 +4,7 @@ In many parser-combinator libraries, the results of these parsers are typically 
 
 This is where **result selection** comes in — a pattern that exists in many combinator constructors.
 
-These constructors allow you to pass a callback that will project the result of the [[🧩 parser|🧩subject]] together with that of the input parser in some way. The exact way this works differs from one combinator to another.
+These constructors allow you to pass a callback that will project the result of the [[🧩subject|🧩 parser]] together with that of the input parser in some way. The exact way this works differs from one combinator to another.
 
 All of these results are packaged into an object.
 

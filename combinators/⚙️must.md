@@ -5,7 +5,7 @@ tags:
 
 #stage-4
 #beta
-This #⚙️combinator validates the result returned by the [[🧩 parser|🧩subject]] using a predicate. If it fails, parsing will fail with [[panic#assertion-failed]].
+This #⚙️combinator validates the result returned by the [[🧩subject|🧩 parser]] using a predicate. If it fails, parsing will fail with [[panic#assertion-failed]].
 
 ```ts title:must.short.ts
 import { int, must } from "parjs";

@@ -69,7 +69,7 @@ const A = int.pipe(
 const B = int
 ```
 
-Char parsers support built-in [[🛠️ tuner|🛠️tuners]] that are similar to combinators, but since these are tuners are not combinators, they don’t result in a parse tree. 
+Char parsers support built-in [[🛠️tuners|🛠️ tuner]] that are similar to combinators, but since these are tuners are not combinators, they don’t result in a parse tree. 
 
 Moreover, even char parsers for parsing elaborate character classes will perform as well as something like `letter` or `digit`!
 

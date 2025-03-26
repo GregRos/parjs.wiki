@@ -4,7 +4,7 @@ v2 comes with more than a few lofty goals. You can read more about how those goa
 
 # 🗜️ Stronger API
 - Overall more functionality to parse different expressions.
-- Hierarchical grouping of functionality new API concepts — [[🛠️ tuner|🛠️️tuners]] and [[🚀booster|🚀boosters]]
+- Hierarchical grouping of functionality new API concepts — [[🛠️️tuners|🛠️ tuner]] and [[🚀boosters|🚀booster]]
 - More powerful and yet more concise
 - Parsers such as `manyTill` won’t discard their results entirely; they will still be accessible.
 - Better handling of user state.

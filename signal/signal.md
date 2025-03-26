@@ -8,8 +8,8 @@ Signals are only used between parsers, as part of their [[parser core]]. Invokin
 
 | Signal                 | Check       |
 | ---------------------- | ----------- |
-| [[okay\|✅okay]]        | `s.isOkay`  |
-| [[signal/fail\|⛔fail]] | `s.isFail`  |
-| [[panic\|😬‍panic]]    | `s.isPanic` |
-| [[die\|💀‍‍die]]       | `s.isDie`   |
+| [[✅okay|okay\]]        | `s.isOkay`  |
+| [[⛔fail|signal/fail\]] | `s.isFail`  |
+| [[😬‍panic|panic\]]    | `s.isPanic` |
+| [[💀‍‍die|die\]]       | `s.isDie`   |
 
